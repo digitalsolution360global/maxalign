@@ -5,41 +5,59 @@ import Link from "next/link";
 
 export default function BlogSection() {
   const blogs = [
-    { title: "How Much Do Dental Implants Cost in Bengaluru? (Factors That Affect Price) – MaxAlign Dental – 3 Oct 2026", 
+    
+    {
+      title:
+        "Dental Crown vs Filling vs Root Canal: Which Does Your Tooth Need? ",
+      desc:
+        "Find out if your injured tooth requires root canal therapy, a protective crown, or a straightforward filling. Examine typical signs and maintain a healthy grin.",
+      img: "/assets/blogs/dental-crown-vs-filling-vs-root-canal.webp",
+      link: "/blogs/dental-crown-vs-filling-vs-root-canal",
+    },
+    {
+      title:
+        "Braces Cost in Bengaluru: Metal vs Ceramic vs Aligners (2026 Guide) ",
+      desc:
+        "Examine the prices of metal, ceramic, and aligner braces in Bengaluru. Visit MaxAlign Dental Clinic to explore treatment costs, timelines, and professional orthodontic guidance.",
+      img: "/assets/blogs/braces-cost-bengaluru-metal-ceramic-aligners.webp",
+      link: "/blogs/braces-cost-bengaluru-metal-ceramic-aligners",
+    },
+
+    { title: "How Much Do Dental Implants Cost in Bengaluru? (Factors That Affect Price) ", 
       desc: "Get the best dental implants at the finest pricing. Learn more about customized restoration plans to make the best smile restoration decision today.",
-       img: "/assets/blogs/dental-implants-cost-bengaluru.jpg.webp", 
+       img: "/assets/blogs/dental-implants-cost-bengaluru.webp", 
        link: "/blogs/dental-implants-cost-bengaluru",
        },
        
-       { title: "Coffee, Tea, and Wine: A Bengaluru Foodie's Guide to Avoiding Stains – MaxAlign Dental – 2 Oct 2026", 
+       { title: "Coffee, Tea, and Wine: A Bengaluru Foodie's Guide to Avoiding Stains ", 
         desc: "Protect your teeth from dark beverage discoloration using proven daily routines, crunchy", 
-        img: "/assets/blogs/coffee-tea-wine-bengaluru.jpg.webp", 
+        img: "/assets/blogs/coffee-tea-wine-bengaluru.webp", 
         link: "/blogs/coffee-tea-wine-bengaluru",
       
       },
-    {
+      {
         title:
-          "Invisalign vs Traditional Braces for Working Professionals in Bengaluru – MaxAlign Dental – 28 Sept 2026",
+          "Invisalign vs Traditional Braces for Working Professionals in Bengaluru ",
         desc:
           "For working professionals in Bengaluru, compare Invisalign and conventional braces. Learn about treatment time, cost, lifestyle convenience, and aesthetics to make an informed decision.",
-        img: "/assets/blogs/invisalign-vs-traditional-braces-working-professionals-bengaluru.jpg.webp",
+        img: "/assets/blogs/invisalign-vs-traditional-braces-working-professionals-bengaluru.webp",
         link: "/blogs/invisalign-vs-traditional-braces-working-professionals-bengaluru",
       },
           {
-        title: "How Long Does Invisalign Really Take? A Realistic Timeline – MaxAlign Dental – 29 Sept 2026",
+        title: "How Long Does Invisalign Really Take? A Realistic Timeline ",
         desc: "Discover how long Invisalign treatment takes, from 6 months for minor corrections to 18–24 months for complex cases. Explore the treatment timeline and tips to achieve your dream smile with MaxAlign Dental.",
-        img: "/assets/blogs/how-long-does-invisalign-really-take.jpg.webp",
+        img: "/assets/blogs/how-long-does-invisalign-really-take.webp",
         link: "/blogs/how-long-does-invisalign-really-take",
       },
           {
-      title: "Dental Clinic for Tooth Pain in Marathahalli – MaxAlign – 11 Sept 2026",
+      title: "Dental Clinic for Tooth Pain in Marathahalli ",
       desc: "Need fast tooth pain treatment Marathahalli trusts? Visit MaxAlign Dental Clinic for gentle emergency relief, modern digital diagnostics, and same-day dental care. Call us now!",
       img: "/assets/blogs/dos-and-donts-after-teeth-whitening-bangalore-dentist-tips.webp",
       link: "/blogs/tooth-pain-treatment-marathahalli",
       },
 
      {
-      title: "Toothache at Night? Here’s How an Emergency Dentist in Marathahalli Can Help – Max Align",
+      title: "Toothache at Night? Here’s How an Emergency Dentist in Marathahalli Can Help ",
       desc: "Experiencing severe midnight tooth pain? Max Align, your trusted emergency dentist Marathahalli, provides urgent relief, root canals, and family dental care today.",
       img: "/assets/blogs/dos-and-donts-after-teeth-whitening-bangalore-dentist-tips.webp",
       link: "/blogs/emergency-dentist-marathahalli-toothache-at-night",

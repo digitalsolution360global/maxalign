@@ -90,10 +90,7 @@ export default function BestInvisalignBlog() {
       <div className="bg-white">
         <section className="relative flex h-[55vh] w-full items-center justify-center bg-gradient-to-b from-[#0A1F26] via-[#0B7A75] to-[#0A1F26] md:h-[65vh]">
           <div className="mx-auto max-w-7xl px-6 text-center">
-            <div className="mb-5 inline-block rounded-full border border-white/20 bg-white/10 px-5 py-2 text-sm font-semibold text-white">
-              MaxAlign Dental | 29 Sept 2026
-            </div>
-
+          
             <h1 className="text-3xl font-bold leading-tight text-white drop-shadow-xl md:text-5xl">
               How Long Does Invisalign Really Take? A Realistic Timeline
             </h1>
@@ -113,7 +110,7 @@ export default function BestInvisalignBlog() {
 
               <div className="overflow-hidden">
                 <Image
-                  src="/assets/blogs/b3.jpg"
+                  src="/assets/blogs/how-long-does-invisalign-really-take.webp"
                   alt="How Long Does Invisalign Really Take? A Realistic Timeline"
                   width={900}
                   height={450}

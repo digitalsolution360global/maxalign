@@ -94,18 +94,14 @@ export default function CoffeeTeaWineBlog() {
 
         <div className="relative z-10 flex h-full items-center justify-center px-6 text-center">
           <div className="max-w-5xl">
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-white/80">
-              MaxAlign Dental
-            </p>
+          
 
             <h1 className="text-3xl md:text-5xl font-bold text-white drop-shadow-xl leading-tight">
               Coffee, Tea, and Wine: A Bengaluru Foodie&apos;s Guide to
               Avoiding Stains
             </h1>
 
-            <p className="mt-5 text-sm md:text-base text-white/80">
-              MaxAlign Dental – 2 Oct 2026
-            </p>
+           
           </div>
         </div>
       </section>
@@ -118,7 +114,7 @@ export default function CoffeeTeaWineBlog() {
             <article className="md:col-span-2 bg-white rounded-xl shadow-lg  overflow-hidden">
               <div className="relative w-full h-[260px] md:h-[420px]">
                 <Image
-                  src="/assets/blogs/coffee-tea-wine-stains.webp"
+                  src="/assets/blogs/coffee-tea-wine-bengaluru.webp"
                   alt="Coffee, Tea, and Wine stains on teeth"
                   fill
                   priority

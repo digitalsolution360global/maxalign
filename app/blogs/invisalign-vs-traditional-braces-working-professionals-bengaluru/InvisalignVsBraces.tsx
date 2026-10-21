@@ -89,18 +89,13 @@ export default function InvisalignVsBracesBlog() {
         <div className="absolute inset-0 bg-black/20" />
 
         <div className="relative z-10 mx-auto max-w-5xl text-center">
-          <span className="mb-6 inline-block rounded-full border border-white/30 bg-white/10 px-5 py-2 text-sm font-semibold tracking-wide text-white">
-            MAXALIGN DENTAL · DENTAL HEALTH
-          </span>
-
+        
           <h1 className="text-3xl font-bold leading-tight text-white sm:text-4xl md:text-5xl lg:text-6xl">
             Invisalign vs Traditional Braces for Working Professionals in
             Bengaluru
           </h1>
 
-          <p className="mt-6 text-sm font-medium text-white/80 md:text-base">
-            MaxAlign Dental · 28 Sept 2026
-          </p>
+         
         </div>
       </section>
 
@@ -111,7 +106,7 @@ export default function InvisalignVsBracesBlog() {
           <article className="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-lg md:col-span-2">
             <div className="relative h-[260px] w-full sm:h-[400px]">
               <Image
-                src="/assets/blogs/b3.jpg"
+                src="/assets/blogs/invisalign-vs-traditional-braces-working-professionals-bengaluru.webp"
                 alt="Invisalign clear aligners compared with traditional braces"
                 fill
                 priority
