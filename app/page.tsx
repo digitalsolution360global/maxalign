@@ -7,6 +7,7 @@ import ServicesCenterSection from "@/components/home/ServicesCenterSection";
 import Appointment from "@/components/home/Appointment";
 import Testimonials from "@/components/home/Testimonials";
 import ContactSection from "@/components/home/ContactSection";
+import EmergencyDentalSection  from "@/components/home/EmergencyDentalSection";
 import BlogSection from "@/components/home/BlogSection";
 
 
@@ -25,7 +26,9 @@ export default function HomePage() {
       <Appointment />
       <Testimonials />
        <BlogSection />
-      <ContactSection />
+        <ContactSection />
+       <EmergencyDentalSection />
+      {/* <ContactSection /> */}
       {/* Other sections of homepage */}
     </>
   );
