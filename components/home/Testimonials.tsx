@@ -7,38 +7,38 @@ import { HiChevronLeft, HiChevronRight } from "react-icons/hi2";
 export default function Testimonials() {
   const reviews = [
     {
-      name: "Ritu Sharma",
+      name: "Rahul Jatav",
       review:
-        "MaxAlign Dental Clinic gave me the best orthodontic care! The invisible aligners worked perfectly and the staff was very friendly.",
-      img: "/assets/t1.jpg",
-      rating: 5,
-    },
-    {
-      name: "Aarav Mehta ",
-      review:
-        "The teeth whitening treatment was amazing. I got results in just one session. Highly recommended!",
+        "I got my RCT done by Dr. Ayushi and had a really good experience. Everything was handled very professionally, from the procedure to the equipment and consultation. The doctor was great, and I’d definitely recommend this clinic!",
       img: "/assets/t2.jpg",
       rating: 5,
     },
     {
-      name: "Priya Sharma",
+      name: "ayushi choudhary",
       review:
-        "Professional, clean, and super advanced clinic. The cavity filling was painless.",
+        "It's a very hygienic clinic and Dr Ayushi is a really knowledgeable and soft spoken dentist. She explained me the procedure and was very precise about the treatment . She listened to my complaint and did the needful treatment. I would highly recommend visiting her clinic for your dental need.",
       img: "/assets/t3.jpg",
       rating: 5,
     },
     {
-      name: "Mehak ",
+      name: "Himanshi Bhardwaj",
       review:
-        "Very polite staff and modern equipment. Best dental experience ever!",
+        "I has a wonderful experience at MaxAlign Dnetal Clinic at Marathahalli, Bangalore. Dr. Ayushi Verma was very gentle and explained everything well. I would really recommend this dental clinic to anyone in the marathahalli area.",
       img: "/assets/t4.jpg",
       rating: 5,
     },
     {
-      name: "Kunal Verma",
+      name: "Naman",
       review:
-        "Quick service, highly skilled doctor! Definitely recommend this clinic.",
+        "As someone who avoided dentists for years, MaxAlign Dental in Marathahalli. changed my perspective. During my routine check-up, Dr. Ayushi Verma,  detected early gum issues I didn't know about. The Doctor, patiently demonstrated proper flossing techniques  Their sterilization protocols are visible everywhere - puts you at ease. Plus: comfortable waiting area!",
       img: "/assets/t2.jpg",
+      rating: 5,
+    },
+      {
+      name: "Shivangi Pathak",
+      review:
+        "Max Align offers excellent dental care with modern technology and a very professional team.The doctors explain every step clearly and make the treatment comfortable.",
+      img: "/assets/t1.jpg",
       rating: 5,
     },
   ];

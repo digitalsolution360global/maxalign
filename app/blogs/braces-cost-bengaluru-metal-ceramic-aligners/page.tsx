@@ -119,7 +119,7 @@ export default function BracesCostBengaluruBlog() {
             <article className="min-w-0 md:col-span-2 bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100">
               <div className="relative w-full h-[260px] sm:h-[340px] md:h-[420px] bg-gray-50">
                 <Image
-                  src="/assets/blogs/braces-cost-bengaluru-metal-ceramic-aligners.webp"
+                  src="/assets/blogs/Bengaluru Braces Cost Guide.webp"
                   alt="Braces Cost in Bengaluru: Metal vs Ceramic vs Aligners"
                   fill
                   priority

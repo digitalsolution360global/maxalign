@@ -19,15 +19,17 @@ export default function HomePage() {
     <>
       <Banner />
       <DrIntro />
-      <Intro />
       <ServicesSection />
+      <Intro />
+      
       <CounterSection />
+       <EmergencyDentalSection />
       <ServicesCenterSection />
       <Appointment />
       <Testimonials />
        <BlogSection />
         <ContactSection />
-       <EmergencyDentalSection />
+      
       {/* <ContactSection /> */}
       {/* Other sections of homepage */}
     </>

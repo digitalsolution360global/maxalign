@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { FaPhoneAlt, FaMapMarkerAlt, FaEnvelope, FaInstagram,  FaWhatsapp } from "react-icons/fa";
+import { FaPhoneAlt,  FaCalendarAlt, FaMapMarkerAlt, FaEnvelope, FaInstagram,  FaWhatsapp } from "react-icons/fa";
 
 export default function Footer() {
   return (
@@ -118,18 +118,16 @@ export default function Footer() {
         </span>
       </div>
 
-      {/* Mobile Fixed Footer - Logo + Call & WhatsApp */}
+      {/* Mobile Fixed Footer - Logo + Call & WhatsApp
       <div className="fixed bottom-0 left-0 w-full bg-[#062023] flex items-center justify-between px-4 py-3 sm:hidden z-50 border-t border-gray-600/40">
-        {/* Logo Left
-        <Link href="/" className="text-[#4EE0D4] font-bold">MaxAlign</Link> */}
-          {/* LEFT → Book Appointment Button */}
+       
   <Link href="/appointment">
     <button className="bg-[#4EE0D4] text-[#062023] font-semibold px-4 py-2 rounded-lg shadow hover:bg-white transition">
       Book Appointment
     </button>
   </Link>
 
-        {/* Call & WhatsApp Buttons Right */}
+     
         <div className="flex gap-2">
           <a href="tel:+919321533345" className="bg-[#4EE0D4] text-[#062023] p-2 rounded flex items-center justify-center hover:bg-white transition">
             <FaPhoneAlt />
@@ -138,7 +136,41 @@ export default function Footer() {
             <FaWhatsapp />
           </a>
         </div>
-      </div>
+      </div> */}
+
+      {/* Mobile Fixed Bottom Navigation */}
+<div className="fixed bottom-0 left-0 z-[100] grid w-full grid-cols-3 border-t border-[#4EE0D4]/20 bg-[#062023] shadow-[0_-5px_20px_rgba(0,0,0,0.25)] sm:hidden">
+
+  {/* Call */}
+  <a
+    href="tel:+919321533345"
+    className="flex flex-col items-center justify-center gap-1 py-3 text-white transition hover:bg-white/5"
+  >
+    <FaPhoneAlt className="text-xl text-[#4EE0D4]" />
+    <span className="text-sm font-medium">Call</span>
+  </a>
+
+  {/* WhatsApp */}
+  <a
+    href="https://wa.me/919321533345"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="flex flex-col items-center justify-center gap-1 border-x border-white/20 py-3 text-white transition hover:bg-white/5"
+  >
+    <FaWhatsapp className="text-xl text-[#4EE0D4]" />
+    <span className="text-sm font-medium">WhatsApp</span>
+  </a>
+
+  {/* Book Appointment */}
+  <Link
+    href="/appointment"
+    className="flex flex-col items-center justify-center gap-1 py-3 text-white transition hover:bg-white/5"
+  >
+    <FaCalendarAlt className="text-xl text-[#4EE0D4]" />
+    <span className="text-sm font-medium">Book</span>
+  </Link>
+
+</div>
 
    {/* Floating WhatsApp Button - Desktop Only */}
 <a

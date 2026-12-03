@@ -11,7 +11,7 @@ export default function BlogSection() {
         "Dental Crown vs Filling vs Root Canal: Which Does Your Tooth Need? ",
       desc:
         "Find out if your injured tooth requires root canal therapy, a protective crown, or a straightforward filling. Examine typical signs and maintain a healthy grin.",
-      img: "/assets/blogs/dental-crown-vs-filling-vs-root-canal.webp",
+      img: "/assets/blogs/Dental Crown vs Filling vs Root Canal.webp",
       link: "/blogs/dental-crown-vs-filling-vs-root-canal",
     },
     {
@@ -19,7 +19,7 @@ export default function BlogSection() {
         "Braces Cost in Bengaluru: Metal vs Ceramic vs Aligners (2026 Guide) ",
       desc:
         "Examine the prices of metal, ceramic, and aligner braces in Bengaluru. Visit MaxAlign Dental Clinic to explore treatment costs, timelines, and professional orthodontic guidance.",
-      img: "/assets/blogs/braces-cost-bengaluru-metal-ceramic-aligners.webp",
+      img: "/assets/blogs/Bengaluru Braces Cost Guide.webp",
       link: "/blogs/braces-cost-bengaluru-metal-ceramic-aligners",
     },
 

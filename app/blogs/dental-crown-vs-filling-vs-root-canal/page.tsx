@@ -90,7 +90,7 @@ const latestBlogs = [
 ];
 
 const articleImage =
-  "/assets/blogs/dental-crown-vs-filling-vs-root-canal.webp";
+  "/assets/blogs/Dental Crown vs Filling vs Root Canal.webp";
 
 const teal = "text-[#0B7A75]";
 

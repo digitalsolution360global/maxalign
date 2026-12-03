@@ -12,7 +12,7 @@ export default function Intro() {
         <div className="md:w-1/2 w-full flex justify-center">
           <div className="relative w-full h-64 sm:h-80 md:h-[400px] lg:h-[500px] rounded-xl overflow-hidden shadow-lg">
             <Image
-              src="/assets/img1.jpg"
+              src="/assets/gallery/g5.webp"
               alt="Maxalign Dental Clinic"
               fill
               className="object-cover w-full h-full rounded-xl"
