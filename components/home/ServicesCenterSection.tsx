@@ -46,19 +46,19 @@ const servicesRight = [
 
 export default function ServicesCenterSection() {
   return (
-    <section className="bg-white py-24">
-      <div className="max-w-7xl mx-auto px-6 md:text-center">
-        <h2 className="text-4xl md:text-5xl font-bold text-[#0B7A75] mb-16">
+    <section className="bg-white py-16 sm:py-18 lg:py-20">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6 md:text-center">
+        <h2 className="text-4xl md:text-5xl font-bold text-[#0B7A75] mb-12 sm:mb-13 lg:mb-14">
           Our Umbrella of Services
         </h2>
 
-        <div className="flex flex-col md:flex-row items-center justify-center gap-12">
+        <div className="flex flex-col md:flex-row items-center justify-center gap-8 lg:gap-10">
           {/* Left services */}
-          <div className="flex flex-col gap-12 md:w-1/3">
+          <div className="flex flex-col gap-8 lg:gap-10 md:w-1/3">
             {servicesLeft.map(({ title, description, icon }, i) => (
               <div
                 key={i}
-                className="flex items-start gap-5 p-6 bg-white rounded-3xl shadow-md hover:shadow-xl transition-all duration-300 hover:scale-[1.03]"
+                className="flex items-start gap-5 p-5 bg-white rounded-3xl shadow-md hover:shadow-xl transition-all duration-300 hover:scale-[1.03]"
               >
                 <div className="bg-[#0B7A75] rounded-full w-16 h-16 flex items-center justify-center animate-bounce flex-shrink-0">
                   {icon}
@@ -86,11 +86,11 @@ export default function ServicesCenterSection() {
           </div>
 
           {/* Right services */}
-          <div className="flex flex-col gap-12 md:w-1/3">
+          <div className="flex flex-col gap-8 lg:gap-10 md:w-1/3">
             {servicesRight.map(({ title, description, icon }, i) => (
               <div
                 key={i}
-                className="flex items-start gap-5 p-6 bg-white rounded-3xl shadow-md hover:shadow-xl transition-all duration-300 hover:scale-[1.03]"
+                className="flex items-start gap-5 p-5 bg-white rounded-3xl shadow-md hover:shadow-xl transition-all duration-300 hover:scale-[1.03]"
               >
                 <div className="bg-[#0B7A75] rounded-full w-16 h-16 flex items-center justify-center animate-bounce flex-shrink-0">
                   {icon}

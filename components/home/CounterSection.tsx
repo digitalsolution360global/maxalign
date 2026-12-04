@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useEffect, useState } from "react";
@@ -12,7 +11,6 @@ const stats = [
     description:
       "Max Align pioneers precision smile design. Our advanced technology ensures flawless alignment.",
     suffix: "+",
-    number: "01",
   },
   {
     value: 5000,
@@ -21,7 +19,6 @@ const stats = [
     description:
       "Trusted by patients nationwide. We deliver life-changing dental confidence.",
     suffix: "+",
-    number: "02",
   },
   {
     value: 99,
@@ -30,7 +27,6 @@ const stats = [
     description:
       "Proven clinical excellence. Your dream smile guaranteed.",
     suffix: "%",
-    number: "03",
   },
 ];
 
@@ -38,94 +34,94 @@ export default function CounterSection() {
   const [counters, setCounters] = useState([0, 0, 0]);
 
   useEffect(() => {
-    const increments = [1, 50, 1];
+    const targets = stats.map((item) => item.value);
+    const duration = 1600;
+    const intervalTime = 20;
+    const steps = duration / intervalTime;
+
+    const increments = targets.map((value) => value / steps);
 
     const interval = setInterval(() => {
       setCounters((prev) =>
-        prev.map((count, idx) =>
-          Math.min(count + increments[idx], stats[idx].value)
+        prev.map((count, index) =>
+          Math.min(count + increments[index], targets[index])
         )
       );
-    }, 40);
+    }, intervalTime);
 
     return () => clearInterval(interval);
   }, []);
 
   return (
-    <section className="relative w-full overflow-hidden bg-[#F3FAF9] py-10 sm:py-12 lg:py-14">
+    <section className="relative w-full overflow-hidden bg-[#F3FAF9] py-5 sm:py-6 lg:py-7">
 
       {/* Background Decoration */}
-      <div className="pointer-events-none absolute -left-32 top-0 h-64 w-64 rounded-full bg-[#4EE0D4]/10 blur-3xl" />
-      <div className="pointer-events-none absolute -right-32 bottom-0 h-64 w-64 rounded-full bg-[#0B7A75]/10 blur-3xl" />
+      <div className="pointer-events-none absolute -left-20 top-0 h-40 w-40 rounded-full bg-[#4EE0D4]/10 blur-3xl" />
+      <div className="pointer-events-none absolute -right-20 bottom-0 h-40 w-40 rounded-full bg-[#0B7A75]/10 blur-3xl" />
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 mx-auto max-w-7xl px-3 sm:px-5 lg:px-6">
 
         {/* Heading */}
-        <div className="mx-auto mb-8 max-w-3xl text-center">
+        <div className="mx-auto mb-5 max-w-3xl text-center sm:mb-6">
 
-          <span className="inline-flex items-center gap-2 rounded-full border border-[#0B7A75]/20 bg-white px-4 py-1.5 text-xs font-bold uppercase tracking-[1.5px] text-[#0B7A75] shadow-sm">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-[#0B7A75]/20 bg-white px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-[#0B7A75] shadow-sm sm:text-xs">
             <FaTooth />
             Our Achievements
           </span>
 
-          <h2 className="mt-3 text-2xl font-extrabold leading-tight text-[#102E35] sm:text-3xl md:text-4xl">
+          <h2 className="mt-2 text-xl font-extrabold leading-tight text-[#102E35] sm:text-2xl md:text-3xl lg:text-4xl">
             Comprehensive{" "}
             <span className="text-[#0B7A75]">
               Dental Care
             </span>
           </h2>
 
-          <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-gray-600 sm:text-base">
+          <p className="mx-auto mt-1.5 max-w-2xl text-xs leading-5 text-gray-600 sm:text-sm sm:leading-6">
             Affordable Dental Clinic in Marathahalli for All Age Groups.
             Experience trusted dental care backed by expertise, technology
             and a commitment to beautiful smiles.
           </p>
 
-          <div className="mx-auto mt-4 flex items-center justify-center gap-2">
-            <span className="h-[2px] w-10 bg-[#0B7A75]/30" />
-            <span className="h-2 w-2 rotate-45 bg-[#0B7A75]" />
-            <span className="h-[2px] w-10 bg-[#0B7A75]/30" />
+          <div className="mx-auto mt-2.5 flex items-center justify-center gap-1.5">
+            <span className="h-[2px] w-7 bg-[#0B7A75]/30" />
+            <span className="h-1.5 w-1.5 rotate-45 bg-[#0B7A75]" />
+            <span className="h-[2px] w-7 bg-[#0B7A75]/30" />
           </div>
         </div>
 
         {/* Statistics Cards */}
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 lg:gap-4">
 
           {stats.map((stat, index) => (
             <div
-              key={stat.number}
-              className="group relative flex flex-col items-center overflow-hidden rounded-2xl border border-[#0B7A75]/15 bg-white px-5 py-6 text-center shadow-[0_8px_22px_rgba(0,0,0,0.12)] transition-all duration-300 hover:-translate-y-1 hover:border-[#4EE0D4] hover:shadow-[0_12px_28px_rgba(0,0,0,0.18)] sm:px-6 sm:py-7"
+              key={stat.label}
+              className="group relative flex flex-col items-center overflow-hidden rounded-xl border border-[#0B7A75]/15 bg-white px-4 py-4 text-center shadow-[0_4px_14px_rgba(0,0,0,0.07)] transition-all duration-300 hover:-translate-y-1 hover:border-[#4EE0D4] hover:shadow-[0_8px_20px_rgba(0,0,0,0.11)] sm:px-4 sm:py-5 lg:py-5"
             >
 
-              {/* Background Number */}
-              {/* <span className="absolute right-4 top-2 text-5xl font-black text-[#0B7A75]/[0.05] transition-colors group-hover:text-[#0B7A75]/10">
-                {stat.number}
-              </span> */}
-
               {/* Icon */}
-              <div className="relative mb-4 flex h-14 w-14 items-center justify-center rounded-xl bg-[#E8F8F5] text-2xl text-[#0B7A75] transition-all duration-300 group-hover:scale-110 group-hover:bg-[#0B7A75] group-hover:text-white">
+              <div className="mb-2.5 flex h-10 w-10 items-center justify-center rounded-lg bg-[#E8F8F5] text-lg text-[#0B7A75] transition-all duration-300 group-hover:scale-110 group-hover:bg-[#0B7A75] group-hover:text-white sm:h-11 sm:w-11 sm:text-xl">
                 {stat.icon}
               </div>
 
               {/* Counter */}
               <div className="flex items-center justify-center gap-1">
-                <h3 className="text-3xl font-extrabold tracking-tight text-[#0B7A75] sm:text-4xl">
-                  {counters[index].toLocaleString("en-IN")}
+                <h3 className="text-2xl font-extrabold tracking-tight text-[#0B7A75] sm:text-3xl lg:text-4xl">
+                  {Math.floor(counters[index]).toLocaleString("en-IN")}
                   {stat.suffix}
                 </h3>
-                <FaArrowUp className="mb-3 text-xs text-[#4EE0D4]" />
+                <FaArrowUp className="mb-2 text-[10px] text-[#4EE0D4]" />
               </div>
 
               {/* Label */}
-              <h4 className="mt-2 text-lg font-bold text-[#173B40] sm:text-xl">
+              <h4 className="mt-1 text-base font-bold text-[#173B40] sm:text-lg">
                 {stat.label}
               </h4>
 
               {/* Divider */}
-              <div className="my-3 h-1 w-10 rounded-full bg-[#4EE0D4] transition-all duration-300 group-hover:w-20" />
+              <div className="my-2 h-1 w-8 rounded-full bg-[#4EE0D4] transition-all duration-300 group-hover:w-14" />
 
               {/* Description */}
-              <p className="max-w-sm text-sm leading-6 text-gray-600">
+              <p className="max-w-sm text-xs leading-5 text-gray-600 sm:text-sm sm:leading-5">
                 {stat.description}
               </p>
 
@@ -138,8 +134,8 @@ export default function CounterSection() {
         </div>
 
         {/* Bottom Message */}
-        <div className="mt-7 text-center">
-          <p className="text-sm font-medium text-[#52666A] sm:text-base">
+        <div className="mt-4 text-center sm:mt-5">
+          <p className="text-xs font-medium text-[#52666A] sm:text-sm">
             Your Smile, Our Priority.{" "}
             <span className="font-bold text-[#0B7A75]">
               Experience the MaxAlign Difference.
