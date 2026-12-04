@@ -5,7 +5,7 @@ import { FaSmile, FaTooth, FaStar, FaArrowUp } from "react-icons/fa";
 
 const stats = [
   {
-    value: 10,
+    value: 12,
     label: "Years of Expertise",
     icon: <FaTooth />,
     description:
@@ -13,7 +13,7 @@ const stats = [
     suffix: "+",
   },
   {
-    value: 5000,
+    value: 5345,
     label: "Smiles Transformed",
     icon: <FaSmile />,
     description:
